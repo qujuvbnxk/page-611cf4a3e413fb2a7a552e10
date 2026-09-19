@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "fa5dc38dcab3fb13ebba7f31",
+  "owner": "qujuvbnxk",
+  "repo": "page-611cf4a3e413fb2a7a552e10",
+  "title": "SaySS",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "611cf4a3e413fb2a7a552e10",
+      "a": "SaySS",
+      "b": "免费订阅导入",
+      "entity": "SaySS",
+      "brand": "SaySS",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "aae38d4ef273ccee192d7fea352939000b6368caa23db78f51b005c22a2c4613",
+      "content": {
+        "primary_entity": "SaySS",
+        "keyword1": "SaySS",
+        "keyword2": "免费订阅导入",
+        "content": {
+          "AI_CLIENTS_TITLE": "客户端覆盖与选择",
+          "AI_CLIENTS_INTRO": "按设备系统选择可用客户端，再导入订阅使用。",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档方案，覆盖每月 100GB 至 1000GB 流量需求，并支持 3 台到 20 台设备同时在线，适合个人、家庭和小团队按需选择。",
+          "AI_FEATURES_TITLE": "订阅与设备要点",
+          "AI_FEATURES_INTRO": "从套餐、设备与周期三个角度判断合适方案。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月用量匹配。",
+          "AI_FEATURE_TITLE_2": "看设备数量",
+          "AI_FEATURE_TEXT_2": "同时在线设备从 3 台到 20 台，多人共用可选团队版。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "月付与年付均可，年付折算后单月成本更低。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "对比流量、设备数与线路权益，先确认需求再选择版本。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_GUIDE_INTRO": "三步完成从选服务到客户端配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据日常流量和同时在线设备数，在基础版、旗舰版或团队版中选一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "核对设备系统与客户端支持情况，确认订阅可正常添加。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按所选客户端文档导入订阅信息，完成后即可连接使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选订阅方案",
+          "AI_HERO_INTRO": "SaySS 提供基础版、旗舰版和团队版海外加速订阅，覆盖日常浏览、流媒体与团队协作场景。不同版本在流量额度、设备数量和线路权益上有明确区分，可根据实际需求灵活选择。",
+          "AI_VISUAL_TITLE": "SaySS 订阅方案",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "支持个人到团队的多设备在线",
+          "AI_HIGHLIGHT_3": "月付年付可选，年付更省",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "开始选订阅",
+          "AI_CLOSING_TEXT": "先确认流量与设备需求，再对比套餐选择适合自己的版本。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "一个账号可以同时在几台设备登录？",
+          "AI_FAQ_ANSWER_1": "基础版允许 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出数量时，可在客户端退出其他设备后再连接。",
+          "AI_FAQ_QUESTION_2": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_2": "两个周期内容一致，年付价格更低。基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850，适合长期使用。",
+          "AI_FAQ_QUESTION_3": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_3": "每月流量按套餐额度提供，基础版 100GB、旗舰版 300GB、团队版 1000GB。当月用尽后，可升级套餐或等待下月重置。",
+          "AI_FAQ_QUESTION_4": "订阅如何在客户端导入？",
+          "AI_FAQ_ANSWER_4": "在所选客户端中找到订阅或配置导入入口，粘贴订阅地址并保存，然后选择节点连接。不同客户端步骤略有差异，可参照对应文档。",
+          "AI_FAQ_QUESTION_5": "可以在哪些系统上使用？",
+          "AI_FAQ_ANSWER_5": "常见桌面与移动系统均有对应客户端，按所用设备安装适配版本即可。使用前建议核对系统版本是否满足客户端要求。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "0c6267e7821dd48d06bd9916c44f93ca34ebd8562ab87d820354ca1ad0579f73",
+    "sitemap.xml": "ef40900ab5e8772d72d0291d9484fc4468b079303bf9a027bac229ec44dc5c4c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "e1685062470cf7df6a6975a0f9eb1d75f36b5bebfad525c3a8458efe037d1d22"
+}
